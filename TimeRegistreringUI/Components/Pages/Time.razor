@@ -1,0 +1,62 @@
+﻿@page "/time"
+@rendermode InteractiveServer
+@inject IHttpClientFactory ClientFactory
+
+
+<h3>Tidsregistrering</h3>
+
+<input @bind="employeeNo" placeholder="Medarbejder nr." />
+<input @bind="prodOrderNo" placeholder="Order nr." />
+
+<button @onclick="Start">Start</button>
+<button @onclick="Pause">Pause</button>
+<button @onclick="Stop">Stop</button>
+
+<p>@status</p>
+
+@code {
+    private string employeeNo;
+    private string prodOrderNo;
+    private string status;
+
+   private async Task Start()
+{
+    try
+    {
+        var client = ClientFactory.CreateClient("Api");
+
+        var response = await client.PostAsJsonAsync("/time/start",
+            new { EmployeeNo = employeeNo, ProdOrderNo = prodOrderNo, OperationNo = "10" });
+
+        var body = await response.Content.ReadAsStringAsync();
+        status = $"{(int)response.StatusCode} {response.ReasonPhrase} - {body}";
+        StateHasChanged();
+    }
+    catch (Exception ex)
+    {
+        status = ex.ToString();
+    }
+}
+
+    private async Task Pause()
+    {
+        var client = ClientFactory.CreateClient("Api");
+
+        var response = await client.PostAsJsonAsync("/time/pause",
+            new { EmployeeNo = employeeNo });
+
+        status = response.IsSuccessStatusCode ? "Paused" : "Error";
+        StateHasChanged();
+    }
+
+    private async Task Stop()
+    {
+        var client = ClientFactory.CreateClient("Api");
+
+        var response = await client.PostAsJsonAsync("/time/stop",
+            new { EmployeeNo = employeeNo });
+
+        status = response.IsSuccessStatusCode ? "Stopped" : "Error";
+        StateHasChanged();
+    }
+}

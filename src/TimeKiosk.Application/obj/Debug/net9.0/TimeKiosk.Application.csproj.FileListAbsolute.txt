@@ -1,0 +1,15 @@
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\bin\Debug\net9.0\TimeKiosk.Application.deps.json
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\bin\Debug\net9.0\TimeKiosk.Application.dll
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\bin\Debug\net9.0\TimeKiosk.Application.pdb
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\bin\Debug\net9.0\TimeKiosk.Domain.dll
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\bin\Debug\net9.0\TimeKiosk.Domain.pdb
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.csproj.AssemblyReference.cache
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.AssemblyInfoInputs.cache
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.AssemblyInfo.cs
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.csproj.CoreCompileInputs.cache
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKios.4F6F2727.Up2Date
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.dll
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\refint\TimeKiosk.Application.dll
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\TimeKiosk.Application.pdb
+C:\users\jbp\desktop\scripts\Timeregistrering\Timekiosk\src\TimeKiosk.Application\obj\Debug\net9.0\ref\TimeKiosk.Application.dll

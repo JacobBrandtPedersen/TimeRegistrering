@@ -1,0 +1,420 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49AD75A2-26EC-4858-AD3F-E49AB926BFF2}|src\\TimeKiosk.Infrastructure\\TimeKiosk.Infrastructure.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.infrastructure\\excel\\exceltimepostingexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AD75A2-26EC-4858-AD3F-E49AB926BFF2}|src\\TimeKiosk.Infrastructure\\TimeKiosk.Infrastructure.csproj|solutionrelative:src\\timekiosk.infrastructure\\excel\\exceltimepostingexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.domain\\entities\\timeposting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|solutionrelative:src\\timekiosk.domain\\entities\\timeposting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{975250D6-F43C-4788-AF17-05962B6F9DCE}|src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{975250D6-F43C-4788-AF17-05962B6F9DCE}|src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj|solutionrelative:src\\timekiosk.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{975250D6-F43C-4788-AF17-05962B6F9DCE}|src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{975250D6-F43C-4788-AF17-05962B6F9DCE}|src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj|solutionrelative:src\\timekiosk.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{975250D6-F43C-4788-AF17-05962B6F9DCE}|src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.worker\\timekiosk.worker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{975250D6-F43C-4788-AF17-05962B6F9DCE}|src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj|solutionrelative:src\\timekiosk.worker\\timekiosk.worker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.application\\usecases\\timetracking\\timetrackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|solutionrelative:src\\timekiosk.application\\usecases\\timetracking\\timetrackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.application\\interfaces\\itimesegmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|solutionrelative:src\\timekiosk.application\\interfaces\\itimesegmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.application\\interfaces\\itimepostingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|solutionrelative:src\\timekiosk.application\\interfaces\\itimepostingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.application\\interfaces\\itimepostingexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|solutionrelative:src\\timekiosk.application\\interfaces\\itimepostingexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D35DE09-B5B3-418D-85B9-ED933B1DABAF}|src\\TimeKiosk.Api\\TimeKiosk.Api.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.api\\dtos\\startrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D35DE09-B5B3-418D-85B9-ED933B1DABAF}|src\\TimeKiosk.Api\\TimeKiosk.Api.csproj|solutionrelative:src\\timekiosk.api\\dtos\\startrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\components\\pages\\time.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\components\\pages\\time.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\timeregistreringui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\timeregistreringui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\timeregistreringui\\timeregistreringui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{F46B9407-53DE-4695-B0CD-CE190899EE62}|TimeRegistreringUI\\TimeRegistreringUI.csproj|solutionrelative:timeregistreringui\\timeregistreringui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D35DE09-B5B3-418D-85B9-ED933B1DABAF}|src\\TimeKiosk.Api\\TimeKiosk.Api.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D35DE09-B5B3-418D-85B9-ED933B1DABAF}|src\\TimeKiosk.Api\\TimeKiosk.Api.csproj|solutionrelative:src\\timekiosk.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D35DE09-B5B3-418D-85B9-ED933B1DABAF}|src\\TimeKiosk.Api\\TimeKiosk.Api.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D35DE09-B5B3-418D-85B9-ED933B1DABAF}|src\\TimeKiosk.Api\\TimeKiosk.Api.csproj|solutionrelative:src\\timekiosk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.domain\\enums\\postingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|solutionrelative:src\\timekiosk.domain\\enums\\postingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.domain\\enums\\timesegmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|solutionrelative:src\\timekiosk.domain\\enums\\timesegmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.domain\\enums\\timesegmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A61912E-F7E4-4966-8051-EFA32742916F}|src\\TimeKiosk.Domain\\TimeKiosk.Domain.csproj|solutionrelative:src\\timekiosk.domain\\enums\\timesegmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.application\\timekiosk.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9775B394-FF0C-49AD-AEA0-A9ACDBD9738F}|src\\TimeKiosk.Application\\TimeKiosk.Application.csproj|solutionrelative:src\\timekiosk.application\\timekiosk.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AD75A2-26EC-4858-AD3F-E49AB926BFF2}|src\\TimeKiosk.Infrastructure\\TimeKiosk.Infrastructure.csproj|c:\\users\\jbp\\desktop\\scripts\\timeregistrering\\timekiosk\\src\\timekiosk.infrastructure\\excel\\timepostingexportworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AD75A2-26EC-4858-AD3F-E49AB926BFF2}|src\\TimeKiosk.Infrastructure\\TimeKiosk.Infrastructure.csproj|solutionrelative:src\\timekiosk.infrastructure\\excel\\timepostingexportworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITimeSegmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\Interfaces\\ITimeSegmentRepository.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Application\\Interfaces\\ITimeSegmentRepository.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\Interfaces\\ITimeSegmentRepository.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Application\\Interfaces\\ITimeSegmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:53:40.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITimePostingExporter.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\Interfaces\\ITimePostingExporter.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Application\\Interfaces\\ITimePostingExporter.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\Interfaces\\ITimePostingExporter.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Application\\Interfaces\\ITimePostingExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:51:27.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StartRequest.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Api\\Dtos\\StartRequest.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Api\\Dtos\\StartRequest.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Api\\Dtos\\StartRequest.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Api\\Dtos\\StartRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:50:29.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TimePosting.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Entities\\TimePosting.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Domain\\Entities\\TimePosting.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Entities\\TimePosting.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Domain\\Entities\\TimePosting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:50:09.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Program.cs",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\Program.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Program.cs",
+              "RelativeToolTip": "TimeRegistreringUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:56:08.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TimeSegmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Enums\\TimeSegmentStatus.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Domain\\Enums\\TimeSegmentStatus.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Enums\\TimeSegmentStatus.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Domain\\Enums\\TimeSegmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:57:15.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TimeTrackingService.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\UseCases\\TimeTracking\\TimeTrackingService.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Application\\UseCases\\TimeTracking\\TimeTrackingService.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\UseCases\\TimeTracking\\TimeTrackingService.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Application\\UseCases\\TimeTracking\\TimeTrackingService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:27:32.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITimePostingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\Interfaces\\ITimePostingRepository.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Application\\Interfaces\\ITimePostingRepository.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\Interfaces\\ITimePostingRepository.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Application\\Interfaces\\ITimePostingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:27:28.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExcelTimePostingExporter.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\Timekiosk.Infrastructure\\Excel\\ExcelTimePostingExporter.cs",
+              "RelativeDocumentMoniker": "src\\Timekiosk.Infrastructure\\Excel\\ExcelTimePostingExporter.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\Timekiosk.Infrastructure\\Excel\\ExcelTimePostingExporter.cs",
+              "RelativeToolTip": "src\\Timekiosk.Infrastructure\\Excel\\ExcelTimePostingExporter.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:06:17.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TimeKiosk.Worker.csproj",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj",
+              "RelativeToolTip": "src\\TimeKiosk.Worker\\TimeKiosk.Worker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T07:05:37.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Worker\\Worker.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Worker\\Worker.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Worker\\Worker.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Worker\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:05:45.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\TimeKiosk.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T10:45:55.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Worker\\Program.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Worker\\Program.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Worker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:05:47.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TimeRegistreringUI",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "RelativeToolTip": "TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T08:58:48.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Time.razor",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Components\\Pages\\Time.razor",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\Components\\Pages\\Time.razor",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Components\\Pages\\Time.razor",
+              "RelativeToolTip": "TimeRegistreringUI\\Components\\Pages\\Time.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T08:59:29.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TimeRegistreringUI.csproj",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "RelativeToolTip": "TimeRegistreringUI\\TimeRegistreringUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T11:28:32.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TimePostingExportWorker.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\Timekiosk.Infrastructure\\Excel\\TimePostingExportWorker.cs",
+              "RelativeDocumentMoniker": "src\\Timekiosk.Infrastructure\\Excel\\TimePostingExportWorker.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\Timekiosk.Infrastructure\\Excel\\TimePostingExportWorker.cs",
+              "RelativeToolTip": "src\\Timekiosk.Infrastructure\\Excel\\TimePostingExportWorker.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:06:09.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "TimeRegistreringUI\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T11:33:32.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "TimeRegistreringUI\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T11:33:39.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TimeRegistreringUI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\TimeRegistreringUI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TimeRegistreringUI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T13:18:28.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TimeSegmentType.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Enums\\TimeSegmentType.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Domain\\Enums\\TimeSegmentType.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Enums\\TimeSegmentType.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Domain\\Enums\\TimeSegmentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:57:18.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TimeKiosk.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\TimeKiosk.Application.csproj",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Application\\TimeKiosk.Application.csproj",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Application\\TimeKiosk.Application.csproj",
+              "RelativeToolTip": "src\\TimeKiosk.Application\\TimeKiosk.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T07:05:28.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Api\\Program.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Api\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAACkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:03:31.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PostingStatus.cs",
+              "DocumentMoniker": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Enums\\PostingStatus.cs",
+              "RelativeDocumentMoniker": "src\\TimeKiosk.Domain\\Enums\\PostingStatus.cs",
+              "ToolTip": "C:\\Users\\jbp\\Desktop\\Scripts\\TimeRegistrering\\TimeKiosk\\src\\TimeKiosk.Domain\\Enums\\PostingStatus.cs",
+              "RelativeToolTip": "src\\TimeKiosk.Domain\\Enums\\PostingStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:57:19.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

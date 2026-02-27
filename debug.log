@@ -1,0 +1,9 @@
+[0225/085758.509:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[0225/085759.185:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[0225/085759.795:ERROR:gpu_init.cc(441)] Passthrough is not supported, GL is disabled
+[0225/090740.041:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[0225/090740.726:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[0225/090741.376:ERROR:gpu_init.cc(441)] Passthrough is not supported, GL is disabled
+[0225/091308.111:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[0225/091308.636:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[0225/091309.003:ERROR:gpu_init.cc(441)] Passthrough is not supported, GL is disabled

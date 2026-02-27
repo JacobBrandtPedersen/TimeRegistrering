@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "TimeKiosk.Application/1.0.0": {
+        "dependencies": {
+          "TimeKiosk.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TimeKiosk.Application.dll": {}
+        }
+      },
+      "TimeKiosk.Domain/1.0.0": {
+        "runtime": {
+          "TimeKiosk.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TimeKiosk.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TimeKiosk.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

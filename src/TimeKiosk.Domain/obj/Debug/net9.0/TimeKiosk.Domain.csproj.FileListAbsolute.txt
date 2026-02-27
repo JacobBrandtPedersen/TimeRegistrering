@@ -1,0 +1,11 @@
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\bin\Debug\net9.0\TimeKiosk.Domain.deps.json
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\bin\Debug\net9.0\TimeKiosk.Domain.dll
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\bin\Debug\net9.0\TimeKiosk.Domain.pdb
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\TimeKiosk.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\TimeKiosk.Domain.AssemblyInfoInputs.cache
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\TimeKiosk.Domain.AssemblyInfo.cs
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\TimeKiosk.Domain.csproj.CoreCompileInputs.cache
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\TimeKiosk.Domain.dll
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\refint\TimeKiosk.Domain.dll
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\TimeKiosk.Domain.pdb
+C:\Users\jbp\Desktop\Scripts\TimeRegistrering\TimeKiosk\src\TimeKiosk.Domain\obj\Debug\net9.0\ref\TimeKiosk.Domain.dll
